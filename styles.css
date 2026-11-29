@@ -118,6 +118,14 @@ section{padding:78px 0}
 .pipeline-item p{margin:0;color:var(--muted)}
 .status-pill{color:var(--green);background:var(--mint);padding:5px 11px;border-radius:999px;font-size:.76rem;font-weight:800;white-space:nowrap}
 .achievement-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.certification-preview{padding-top:35px}
+.certification-summary{padding:28px 0;background:var(--soft);border-block:1px solid var(--line)}
+.certification-summary .grid-3{max-width:760px}
+.certification-summary strong{display:block;color:var(--green);font-size:2rem;line-height:1.1}
+.certification-summary span{color:var(--muted);font-size:.85rem}
+.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.cert-card h3{margin-bottom:14px}
+.cert-card small{display:block;color:var(--muted);font-size:.75rem;margin-top:1px}
 .achievement{min-height:215px}
 .achievement>strong{display:block;color:var(--green);font-size:1.7rem;letter-spacing:-.04em;margin-bottom:11px}
 .achievement p{color:var(--muted)}
