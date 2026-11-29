@@ -85,6 +85,7 @@ section{padding:78px 0}
 .page-hero p{max-width:760px;color:var(--muted);font-size:1.08rem}
 .crumb{color:var(--green);font-size:.82rem;font-weight:800;margin-bottom:16px}
 .profile-layout{display:grid;grid-template-columns:.58fr 1.42fr;gap:58px;align-items:center;padding-top:25px}
+@media(max-width:760px){.affiliation-grid{grid-template-columns:1fr 1fr}}
 .profile-photo{margin:0;padding:14px;background:#fff;border-radius:25px;border:1px solid var(--line);box-shadow:var(--shadow)}
 .profile-photo img{width:100%;max-height:470px;object-fit:contain}
 .profile-photo figcaption{color:#526259;text-align:center;padding:10px 4px 2px;font-weight:700}
@@ -99,6 +100,14 @@ section{padding:78px 0}
 .research-feature{display:grid;grid-template-columns:.8fr 1.2fr;gap:62px;padding:38px;border:1px solid var(--line);border-radius:27px;background:var(--surface);box-shadow:var(--shadow)}
 .research-feature h2{margin-top:14px}
 .visual-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.method-cards{margin-bottom:15px}
+.statistics-panel{margin-top:15px}
+.affiliations-section{margin-top:20px}
+.affiliation-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.affiliation{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.affiliation strong,.affiliation small{display:block}.affiliation strong{font-size:.88rem;line-height:1.2}.affiliation small{color:var(--muted);font-size:.72rem;margin-top:3px}
+.affiliation-mark{display:grid;place-items:center;flex:0 0 52px;height:52px;border-radius:14px;background:var(--green-dark);color:#fff;font-size:.72rem;font-weight:900;letter-spacing:-.04em}
+.affiliation-mark.uaeu{background:#8a1832}.affiliation-mark.pu{background:#185a42}.affiliation-mark.gc{background:#8b6a2c}.affiliation-mark.nyu{background:#5c0b20}.affiliation-mark.uom{background:#0b4c83}.affiliation-mark.uoc{background:#146b73}.affiliation-mark.une{background:#642d78}
 .visual{margin:0;padding:12px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
 .visual img{width:100%;height:220px;object-fit:contain;border-radius:13px;background:#f6f7f4}
 .caption{padding:12px 5px 4px;color:var(--muted);font-size:.82rem}
@@ -119,6 +128,9 @@ section{padding:78px 0}
 .status-pill{color:var(--green);background:var(--mint);padding:5px 11px;border-radius:999px;font-size:.76rem;font-weight:800;white-space:nowrap}
 .achievement-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
 .certification-preview{padding-top:35px}
+.teaching-summary{padding:28px 0;background:var(--soft);border-block:1px solid var(--line)}
+.teaching-summary strong{display:block;color:var(--green);font-size:2rem;line-height:1.1}
+.teaching-summary span{color:var(--muted);font-size:.85rem}
 .certification-summary{padding:28px 0;background:var(--soft);border-block:1px solid var(--line)}
 .certification-summary .grid-3{max-width:760px}
 .certification-summary strong{display:block;color:var(--green);font-size:2rem;line-height:1.1}
