@@ -212,10 +212,10 @@ window.PUBLICATIONS = [
     "id": "P61",
     "year": 2020,
     "title": "O-β-GlcNAcylation, chloroquine and 2-hydroxybenzohydrazine may hamper SARS-CoV-2 entry by inhibiting ACE2 phosphorylation",
-    "citation": "Status in supplied CV: described as available online / under review. Author order: Waqar Ahmad, Kamran Shabbiri, Nadeem Islam.",
+    "citation": "Preprint · Authors: Waqar Ahmad, Kamran Shabbiri and Nadeem Islam.",
     "doi": "",
     "pmid": "",
-    "status": "Preprint / manuscript status to confirm",
+    "status": "Preprint",
     "kind": "Preprint",
     "topic": "RNA, viruses & cancer"
   },

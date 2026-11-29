@@ -111,7 +111,7 @@
           body.appendChild(title);
           const citation = document.createElement('p');
           citation.className = 'citation';
-          citation.textContent = row.citation || 'Citation details not listed in the supplied record.';
+          citation.textContent = row.citation || ''; 
           body.appendChild(citation);
           const topicTag = document.createElement('span');
           topicTag.className = 'pub-topic';
@@ -120,11 +120,6 @@
           const linkRow = document.createElement('div');
           linkRow.className = 'publication-links';
           if (row.pmid) linkRow.appendChild(makeLink('PubMed · PMID ' + row.pmid, 'https://pubmed.ncbi.nlm.nih.gov/' + encodeURIComponent(row.pmid) + '/'));
-          else {
-            const noPmid = document.createElement('span');
-            noPmid.textContent = 'No PMID listed';
-            linkRow.appendChild(noPmid);
-          }
           if (row.pmcid) linkRow.appendChild(makeLink('PMC ' + row.pmcid, 'https://pmc.ncbi.nlm.nih.gov/articles/' + encodeURIComponent(row.pmcid) + '/'));
           if (row.doi) linkRow.appendChild(makeLink('DOI ' + row.doi, 'https://doi.org/' + encodeURI(row.doi)));
           body.appendChild(linkRow);
