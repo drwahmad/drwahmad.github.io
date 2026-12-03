@@ -75,7 +75,7 @@
       const year = yearSelect.value;
       const topic = topicSelect.value;
       const filtered = records.filter(row => {
-        const haystack = [row.title, row.citation, row.topic, row.id].join(' ').toLowerCase();
+        const haystack = [row.title, row.citation, row.topic, row.id, row.pmid, row.evidence].join(' ').toLowerCase();
         return (!term || haystack.includes(term)) &&
           (!year || String(row.year) === year) &&
           (!topic || row.topic === topic);
@@ -113,6 +113,7 @@
           citation.className = 'citation';
           citation.textContent = row.citation || ''; 
           body.appendChild(citation);
+          if (row.evidence) { const evidence = document.createElement('p'); evidence.className = 'pub-evidence'; evidence.textContent = row.evidence; body.appendChild(evidence); }
           const topicTag = document.createElement('span');
           topicTag.className = 'pub-topic';
           topicTag.textContent = row.topic;

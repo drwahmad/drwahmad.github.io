@@ -6,6 +6,7 @@ A responsive professional website built with standard HTML, CSS and JavaScript. 
 
 - Home and professional profile
 - Research programmes and methods
+- Clinical research and epidemiology (epidemiology.html), with study-specific cohort sizes and primary publication links
 - Projects and manuscripts in progress
 - Publications, organised by year with search and filters
 - Career and technical skills
@@ -26,3 +27,7 @@ GitHub Pages can publish a site from the root of a branch. See the [GitHub Pages
 ## Maintenance
 
 Keep a copy of the repository and website package. The site uses local image assets and standard web files, so it can be moved to another static host. The public contact page lists email and professional profiles.
+
+## December 2026 clinical portfolio update
+
+The clinical research page distinguishes the 6,048 HCV RNA-positive cohort (PMID 21777434), 3,160 RNA-positive patients selected from 4,020 antibody-positive individuals (PMID 21663629), and other individual studies. Cohorts may overlap and are not added together. The 40+ countries figure describes the researcher’s wider clinical experience, not a multi-country trial. Publication archive evidence notes are searchable by PMID and cohort size.

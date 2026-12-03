@@ -8,7 +8,8 @@ window.PUBLICATIONS = [
     "pmid": "41943156",
     "status": "Published article or chapter",
     "kind": "Article",
-    "topic": "RNA, viruses & cancer"
+    "topic": "Clinical research & epidemiology",
+    "evidence": "Host-miRNA clinical research; data curation and formal analysis."
   },
   {
     "id": "P59",
@@ -52,7 +53,8 @@ window.PUBLICATIONS = [
     "pmid": "40841549",
     "status": "Published article or chapter",
     "kind": "Article",
-    "topic": "RNA, viruses & cancer"
+    "topic": "Clinical research & epidemiology",
+    "evidence": "154 infected patients and 31 controls; multi-ethnic UAE cohort; 51 samples in sequencing discovery."
   },
   {
     "id": "P53",
@@ -107,7 +109,8 @@ window.PUBLICATIONS = [
     "pmid": "37145095",
     "status": "Published article or chapter",
     "kind": "Article",
-    "topic": "RNA, viruses & cancer"
+    "topic": "Clinical research & epidemiology",
+    "evidence": "Systematic review of COVID-19 miRNA biomarkers."
   },
   {
     "id": "P51",
@@ -151,7 +154,8 @@ window.PUBLICATIONS = [
     "pmid": "35043040",
     "status": "Published article or chapter",
     "kind": "Article",
-    "topic": "RNA, viruses & cancer"
+    "topic": "Clinical research & epidemiology",
+    "evidence": "Review of SARS-CoV-2 biology, epidemiology and vaccination."
   },
   {
     "id": "P49",
@@ -361,7 +365,8 @@ window.PUBLICATIONS = [
     "pmid": "22397681",
     "status": "Published article or chapter",
     "kind": "Article",
-    "topic": "Viral hepatitis & liver disease"
+    "topic": "Clinical research & epidemiology",
+    "evidence": "Clinical liver fibrosis and cirrhosis gene-expression profiling."
   },
   {
     "id": "P27",
@@ -427,7 +432,8 @@ window.PUBLICATIONS = [
     "pmid": "21777434",
     "status": "Published article or chapter",
     "kind": "Article",
-    "topic": "Viral hepatitis & liver disease"
+    "topic": "Clinical research & epidemiology",
+    "evidence": "6,048 HCV RNA-positive patients; three cohorts; genotype, viral load and serum markers."
   },
   {
     "id": "P13",
@@ -460,7 +466,8 @@ window.PUBLICATIONS = [
     "pmid": "21663629",
     "status": "Published article or chapter",
     "kind": "Article",
-    "topic": "Viral hepatitis & liver disease"
+    "topic": "Clinical research & epidemiology",
+    "evidence": "3,160 HCV RNA-positive patients selected from 4,020 antibody-positive individuals; genotype-specific serum-marker and ROC analysis."
   },
   {
     "id": "P16",
@@ -493,7 +500,8 @@ window.PUBLICATIONS = [
     "pmid": "21507271",
     "status": "Published article or chapter",
     "kind": "Article",
-    "topic": "Viral hepatitis & liver disease"
+    "topic": "Clinical research & epidemiology",
+    "evidence": "157 HCV patients with liver biopsy; development of the Fibrosis–Cirrhosis Index."
   },
   {
     "id": "P19",
@@ -548,7 +556,8 @@ window.PUBLICATIONS = [
     "pmid": "21352567",
     "status": "Published article or chapter",
     "kind": "Article",
-    "topic": "Viral hepatitis & liver disease"
+    "topic": "Clinical research & epidemiology",
+    "evidence": "567 HBeAg-negative HBV patients followed for one year; diagnostic classification."
   },
   {
     "id": "P24",
@@ -581,7 +590,8 @@ window.PUBLICATIONS = [
     "pmid": "20818816",
     "status": "Published article or chapter",
     "kind": "Article",
-    "topic": "Viral hepatitis & liver disease"
+    "topic": "Clinical research & epidemiology",
+    "evidence": "1,364 HCV RNA-positive adults; Lahore transmission risks and genotype distribution."
   },
   {
     "id": "P06",
